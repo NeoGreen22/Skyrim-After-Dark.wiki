@@ -47,7 +47,7 @@
 
 [SexLab-Separate-Orgasm 2023-01-16.7z](https://www.loverslab.com/files/file/5929-sexlab-separate-orgasm-se/)
 
-[SLGP - SexLab Grass Patch SLSO 1.0.0.rar](https://www.loverslab.com/files/file/25455-slgp-sexlab-grass-patch/)
+[ASL Patch for SLGP - SexLab Grass Patch SLSO.7z](https://www.loverslab.com/files/file/27407-sexlab-anim-stage-labels/?do=download&r=1727950&confirm=1&t=1&csrfKey=abdae872e503f8101e8cf289c09558f1)
 
 
 
