@@ -51,6 +51,8 @@
 
 [Intelligent Voiced Dirty Talk SE V1-4-0.zip](https://www.loverslab.com/files/file/26013-intelligent-voiced-dirty-talk-se/?do=download&r=1566408&confirm=1&t=1&csrfKey=abdae872e503f8101e8cf289c09558f1)
 
+[IVDT 1.4.0 Hentai Edition V4.7z](https://www.loverslab.com/files/file/26300-ivdt-140-hentai-edition-v4-voice-packs/?do=download&r=1964325&confirm=1&t=1&csrfKey=abdae872e503f8101e8cf289c09558f1)
+
 
 
 
