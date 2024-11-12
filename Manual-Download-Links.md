@@ -27,5 +27,10 @@
 
 [Creature Framework SE 1.0.1](https://www.loverslab.com/files/file/5462-creature-framework-se/)
 
+[More Nasty Critters Special/Anniversary Edition V15.6](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/)
+
+[SexLab Animation Loader SSE 1.0.0](https://www.loverslab.com/files/file/5328-sexlab-animation-loader-sse/)
+
+[No Overpenetration SE 1.0](https://www.loverslab.com/files/file/5328-sexlab-animation-loader-sse/)
 
 
