@@ -49,7 +49,7 @@
 
 [ASL Patch for SLGP - SexLab Grass Patch SLSO.7z](https://www.loverslab.com/files/file/27407-sexlab-anim-stage-labels/?do=download&r=1727950&confirm=1&t=1&csrfKey=abdae872e503f8101e8cf289c09558f1)
 
-
+[https://www.loverslab.com/files/file/26013-intelligent-voiced-dirty-talk-se/?do=download&r=1566408&confirm=1&t=1&csrfKey=abdae872e503f8101e8cf289c09558f1](Intelligent Voiced Dirty Talk SE V1-4-0.zip)
 
 
 
