@@ -14,6 +14,9 @@
 
 [Zaki Dirt and Blood FOMOD.zip, Zaki Dirt and Blood Textures, Zaki Dirt and Blood Slavetats 1.0.1.7z](https://drive.google.com/drive/folders/1vIacJbUM7ebSFe-FE1c4Ia4LAXprFnN7)
 
+[Apropos 2 1.0.0.10](https://drive.google.com/file/d/15ixPlVZhjqi_J4WTSNsePioP2kBfw9b3/view?usp=sharing)
+
+
 
 
 
@@ -27,20 +30,6 @@
 
 
 [SexLabFrameworkAE_v166b.7z (**Direct Link**)](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/?do=download&r=1884788&confirm=1&t=1&csrfKey=abdae872e503f8101e8cf289c09558f1)
-
-[Apropos 2 1.0.0.10](https://www.loverslab.com/files/file/7289-apropos-2/)
-
-[Apropos 2 SE Patch](https://www.loverslab.com/applications/core/interface/file/attachment.php?id=638152)
-### Special Instructions for Apropos 2  SE Patch
-* 1. unzip the file (the original Apropos 2 Mod for Skyrim LE...you can find that here on LL)
-
-* 2. Download the Pex file above (called Apropos2SystemConfig.pex)
-
-* 3. Replace the file of the same name in the set of files you extracted in step 1
-
-* 4. Rezip the file (recommend using 7 zip) 
-
-
 
 [SexLabFrameworkAE_v166b.7z](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/)
 
