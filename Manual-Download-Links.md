@@ -53,6 +53,8 @@
 
 [IVDT 1.4.0 Hentai Edition V4.7z](https://www.loverslab.com/files/file/26300-ivdt-140-hentai-edition-v4-voice-packs/?do=download&r=1964325&confirm=1&t=1&csrfKey=abdae872e503f8101e8cf289c09558f1)
 
+[Elaisha IVDT 1.3.0.7z](https://www.loverslab.com/files/file/26300-ivdt-140-hentai-edition-v4-voice-packs/?do=download&r=1664198&confirm=1&t=1&csrfKey=abdae872e503f8101e8cf289c09558f1)
+
 
 
 
