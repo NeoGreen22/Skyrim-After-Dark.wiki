@@ -12,7 +12,7 @@
 
 [SexLabAroused Redux V28b SSE Modified by BakaFactory(2020 11 17)).7z](https://drive.google.com/file/d/1SlvS2KRY6UscQisro8GEskwCCKg4Wa3G/view)
 
-[Zaki Dirt and Blood FOMOD.zip](https://drivhttps://drive.google.com/file/d/1F8XVjrfGpjOQfTTHte7zPrv0Q0GVvkHF/view?usp=drive_linke.google.com/drive/folders/1vIacJbUM7ebSFe-FE1c4Ia4LAXprFnN7)
+[Zaki Dirt and Blood FOMOD.zip, Zaki Dirt and Blood Textures, Zaki Dirt and Blood Slavetats 1.0.1.7z](https://drive.google.com/drive/folders/1vIacJbUM7ebSFe-FE1c4Ia4LAXprFnN7)
 
 
 
