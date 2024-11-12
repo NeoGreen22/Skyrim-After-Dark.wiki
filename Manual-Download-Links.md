@@ -24,5 +24,7 @@
 
 [SexLabFrameworkAE_v166b.7z](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/)
 
+[Creature Framework SE 1.0.1](https://www.loverslab.com/files/file/5462-creature-framework-se/)
+
 
 
