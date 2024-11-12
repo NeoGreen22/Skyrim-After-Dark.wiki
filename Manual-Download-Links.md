@@ -31,7 +31,7 @@
 [Apropos 2 1.0.0.10](https://www.loverslab.com/files/file/7289-apropos-2/)
 
 [Apropos 2 SE Patch](https://www.loverslab.com/applications/core/interface/file/attachment.php?id=638152)
-### Special Instructions for Apropos 2 
+### Special Instructions for Apropos 2  SE Patch
 * 1. unzip the file (the original Apropos 2 Mod for Skyrim LE...you can find that here on LL)
 
 * 2. Download the Pex file above (called Apropos2SystemConfig.pex)
