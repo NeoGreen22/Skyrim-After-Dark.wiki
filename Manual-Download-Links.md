@@ -33,4 +33,5 @@
 
 [No Overpenetration SE 1.0](https://www.loverslab.com/files/file/10339-no-overpenetration-se/)
 
+[SLACS - SexLab Advanced Cum Stages 0.3.0b](https://www.loverslab.com/files/file/12808-slacs-sexlab-advanced-cum-stages/)
 
