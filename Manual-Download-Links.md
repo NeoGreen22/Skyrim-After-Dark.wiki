@@ -17,6 +17,8 @@
 # Regular Links
 [Fores New Idles in Skyrim SE - FNIS SE](https://www.nexusmods.com/skyrimspecialedition/mods/3038)
 
+[Dirt and Blood](https://www.nexusmods.com/skyrimspecialedition/mods/38886)
+
 
 #  Sex Labs
 
@@ -34,4 +36,8 @@
 [No Overpenetration SE 1.0](https://www.loverslab.com/files/file/10339-no-overpenetration-se/)
 
 [SLACS - SexLab Advanced Cum Stages 0.3.0b](https://www.loverslab.com/files/file/12808-slacs-sexlab-advanced-cum-stages/)
+
+[Dirt & Blood & Cum 0.1.3](https://www.loverslab.com/files/file/20810-dirt-blood-cum/)
+
+
 
