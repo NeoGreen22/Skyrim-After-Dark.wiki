@@ -14,7 +14,8 @@
 
 
 
-
+# Regular Links
+[Fores New Idles in Skyrim SE - FNIS SE](https://www.nexusmods.com/skyrimspecialedition/mods/3038)
 
 
 #  Sex Labs
