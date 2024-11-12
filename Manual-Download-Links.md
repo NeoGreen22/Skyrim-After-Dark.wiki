@@ -28,6 +28,12 @@
 
 [SexLabFrameworkAE_v166b.7z (**Direct Link**)](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/?do=download&r=1884788&confirm=1&t=1&csrfKey=abdae872e503f8101e8cf289c09558f1)
 
+[Apropos 2 1.0.0.10](https://www.loverslab.com/files/file/7289-apropos-2/)
+
+[Apropos 2 SE Patch](https://www.loverslab.com/applications/core/interface/file/attachment.php?id=638152)
+
+
+
 [SexLabFrameworkAE_v166b.7z](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/)
 
 [Creature Framework SE 1.0.1](https://www.loverslab.com/files/file/5462-creature-framework-se/)
