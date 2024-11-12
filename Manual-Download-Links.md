@@ -9,7 +9,10 @@ Google Drive
 
 
 Sex Labs
-[SexLabFrameworkAE_v166b.7z](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/?do=download&r=1884788&confirm=1&t=1&csrfKey=abdae872e503f8101e8cf289c09558f1)
+
+
+[SexLabFrameworkAE_v166b.7z Direct Link](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/?do=download&r=1884788&confirm=1&t=1&csrfKey=abdae872e503f8101e8cf289c09558f1)
+[SexLabFrameworkAE_v166b.7z](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/)
 
 
 
